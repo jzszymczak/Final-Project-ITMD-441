@@ -287,3 +287,12 @@ grind silently.
 - **Adding the same product twice creates two rows.** This means find()
   isn't matching correctly — double check you're comparing i.id to
   product.id, not comparing the whole object.
+
+## Possible Commits
+
+1. Added additional demoOverrides
+2. Tested an add and remove from cart feature
+3. Tested a feature to remove 1 quantity of a product while in the cart
+4. Get a dynamic total price from all the current items in the cart
+5. Test whether checkout form is empty or invalid
+6. If checkout form is valid, empty the cart and provide a verification message
